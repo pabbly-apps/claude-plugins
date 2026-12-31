@@ -1,0 +1,14 @@
+{
+  "name": "pabbly",
+  "owner": {
+    "name": "Pabbly"
+  },
+  "plugins": [
+    {
+      "name": "pabbly-studio",
+      "source": "./pabbly-studio",
+      "description": "Build, change and publish Pabbly Studio apps from Claude Code."
+    }
+  ],
+  "description": "Pabbly's plugins for Claude Code."
+}

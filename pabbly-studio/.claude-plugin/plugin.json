@@ -1,0 +1,8 @@
+{
+  "name": "pabbly-studio",
+  "description": "Build, change and publish Pabbly Studio apps from Claude Code. Connects Pabbly Studio, teaches the way a change gets live, and says so when one did not.",
+  "version": "1.0.0",
+  "author": { "name": "Pabbly", "url": "https://www.pabbly.com/studio/" },
+  "homepage": "https://www.pabbly.com/studio/",
+  "keywords": ["pabbly", "pabbly-studio", "deploy", "web-apps", "mcp"]
+}
