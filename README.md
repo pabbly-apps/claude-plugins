@@ -21,3 +21,7 @@ Then run `/mcp`, choose the Pabbly Studio server and sign in.
 The check at the end needs Node.js on your computer. It reads only the current session on your computer and sends nothing anywhere.
 
 If you added Pabbly Studio to Claude Code by hand before, remove that one so the tools are not listed twice.
+
+## Privacy
+
+Pabbly's privacy policy: https://www.pabbly.com/privacy-policy/
