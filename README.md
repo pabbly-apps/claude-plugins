@@ -25,3 +25,7 @@ If you added Pabbly Studio to Claude Code by hand before, remove that one so the
 ## Privacy
 
 Pabbly's privacy policy: https://www.pabbly.com/privacy-policy/
+
+## License
+
+Free to install and use with Pabbly's products. Changing or redistributing it is not allowed. See [LICENSE](LICENSE).
